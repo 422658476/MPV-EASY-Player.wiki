@@ -1,3 +1,5 @@
+🌐 Language of this page  : `中文` | [`English`](https://github-com.translate.goog/422658476/MPV-EASY-Player/wiki?_x_tr_sl=zh-CN&_x_tr_tl=en&_x_tr_hl=zh-CN&_x_tr_pto=wapp)
+
 **帮助翻译MPV-EASY Player的语言文件**
 
 如果你喜欢这个播放器，并且有能力把它翻译成你熟悉的语言：

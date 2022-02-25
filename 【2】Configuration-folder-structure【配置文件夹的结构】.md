@@ -16,3 +16,7 @@
 
 - MPV-EASY Player中这个文件存放于【MPV-EASY Player\data\mpv-easy-data\input.conf】
 
+**mpv可以使用的各种脚本请参考这个汇总页面**
+
+https://github.com/mpv-player/mpv/wiki/User-Scripts
+

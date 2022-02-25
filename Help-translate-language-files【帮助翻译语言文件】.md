@@ -1,4 +1,4 @@
-🌐 Language of this page  : `中文` | [`English`](https://github.com/422658476/MPV-EASY-Player/wiki/Help-translate-language-files%E3%80%90%E5%B8%AE%E5%8A%A9%E7%BF%BB%E8%AF%91%E8%AF%AD%E8%A8%80%E6%96%87%E4%BB%B6%E3%80%91?_x_tr_sl=zh-CN&_x_tr_tl=en&_x_tr_hl=zh-CN&_x_tr_pto=wapp)
+🌐 Language of this page  : `中文` | [`English`](https://github-com.translate.goog/422658476/MPV-EASY-Player/wiki/Help-translate-language-files%E3%80%90%E5%B8%AE%E5%8A%A9%E7%BF%BB%E8%AF%91%E8%AF%AD%E8%A8%80%E6%96%87%E4%BB%B6%E3%80%91?_x_tr_sl=zh-CN&_x_tr_tl=en&_x_tr_hl=zh-CN&_x_tr_pto=wapp)
 
 **帮助翻译MPV-EASY Player的语言文件**
 

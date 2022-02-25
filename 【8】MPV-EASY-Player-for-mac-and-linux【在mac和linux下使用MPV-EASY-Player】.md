@@ -71,3 +71,7 @@ layouts["bottombar"]改成layouts["box"] 同时 layouts["box"]改成layouts["bot
 
 因为mpv for mac可能不会读取layout=*** 这个设置，而是直接忽略并强行使用layout=bottombar，由于修改的样式在layout=box时才会生效，mpv for mac只会强行读取layout=bottombar处的代码时，通过上方代码的互换，可以把修改后的样式代码从box样式下转移到bottombar样式下。
 
+
+---
+
+[back to top【返回此页顶部】](#)

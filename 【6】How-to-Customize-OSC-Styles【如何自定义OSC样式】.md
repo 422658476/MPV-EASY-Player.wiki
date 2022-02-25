@@ -1,4 +1,4 @@
-🌐 Language of this page  : `中文` | [`English`](https://github-com.translate.goog/422658476/MPV-EASY-Player/wiki?_x_tr_sl=zh-CN&_x_tr_tl=en&_x_tr_hl=zh-CN&_x_tr_pto=wapp)
+🌐 Language of this page  : `中文` | [`English`](https://github-com.translate.goog/422658476/MPV-EASY-Player/wiki/%E3%80%906%E3%80%91How-to-Customize-OSC-Styles%E3%80%90%E5%A6%82%E4%BD%95%E8%87%AA%E5%AE%9A%E4%B9%89OSC%E6%A0%B7%E5%BC%8F%E3%80%91?_x_tr_sl=zh-CN&_x_tr_tl=en&_x_tr_hl=zh-CN&_x_tr_pto=wapp)
 
 ![](https://github.com/422658476/MPV-EASY-Player/blob/master/img/mpv-easy-player-4.png)
 

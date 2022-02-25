@@ -45,7 +45,3 @@
 **教程【如何制作MPV-EASY Player/MPV Player的OSC外观样式】：**
 
 https://www.rjno1.com/modify-mpv-osc-style/
-
----
-
-[back to top【返回此页顶部】](#)

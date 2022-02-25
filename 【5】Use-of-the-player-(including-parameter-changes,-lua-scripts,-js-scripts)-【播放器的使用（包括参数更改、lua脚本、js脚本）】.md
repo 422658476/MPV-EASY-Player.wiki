@@ -77,3 +77,7 @@ https://github.com/mpv-player/mpv/wiki/User-Scripts
 >[pause-when-minimize.lua](https://github.com/mpv-player/mpv/tree/master/TOOLS/lua)         ----> 最小化时自动暂停
 
 >[playlistmanager.lua](https://github.com/jonniek/mpv-playlistmanager)         ----> 高级播放列表，为了外观样式和多国语言的支持代码经过些许修改，需要你按下脚本中的快捷键才能使用
+
+---
+
+[back to top【返回此页顶部】](#)

@@ -1,4 +1,4 @@
-🌐 Language of this page  : `中文` | [`English`](https://github-com.translate.goog/422658476/MPV-EASY-Player/wiki?_x_tr_sl=zh-CN&_x_tr_tl=en&_x_tr_hl=zh-CN&_x_tr_pto=wapp)
+🌐 Language of this page  : `中文` | [`English`](https://github-com.translate.goog/422658476/MPV-EASY-Player/wiki/%E3%80%908%E3%80%91MPV-EASY-Player-for-mac-and-linux%E3%80%90%E5%9C%A8mac%E5%92%8Clinux%E4%B8%8B%E4%BD%BF%E7%94%A8MPV-EASY-Player%E3%80%91?_x_tr_sl=zh-CN&_x_tr_tl=en&_x_tr_hl=zh-CN&_x_tr_pto=wapp)
 
 **linux**
 

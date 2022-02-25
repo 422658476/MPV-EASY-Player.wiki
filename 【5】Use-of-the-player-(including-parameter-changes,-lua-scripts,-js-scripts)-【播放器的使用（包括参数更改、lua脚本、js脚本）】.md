@@ -1,3 +1,5 @@
+🌐 Language of this page  : `中文` | [`English`](https://github-com.translate.goog/422658476/MPV-EASY-Player/wiki/%E3%80%905%E3%80%91Use-of-the-player-(including-parameter-changes,-lua-scripts,-js-scripts)-%E3%80%90%E6%92%AD%E6%94%BE%E5%99%A8%E7%9A%84%E4%BD%BF%E7%94%A8%EF%BC%88%E5%8C%85%E6%8B%AC%E5%8F%82%E6%95%B0%E6%9B%B4%E6%94%B9%E3%80%81lua%E8%84%9A%E6%9C%AC%E3%80%81js%E8%84%9A%E6%9C%AC%EF%BC%89%E3%80%91?_x_tr_sl=zh-CN&_x_tr_tl=en&_x_tr_hl=zh-CN&_x_tr_pto=wapp)
+
 **MPV播放器的使用（包括参数更改、lua脚本、js脚本、自定义快捷键）**
 
 当你通过以上步骤知道如何在windows下灵活的正常使用mpv后，就可以开始对mpv进行各种自定义了，当然自定义基于你对manual.pdf（说明文档）中内容的了解程度而定，越熟悉越能使其强大，如果你并不关心manual.pdf（说明文档），那么也无所谓，因为【portable-data】【mpv-easy-data】文件夹中的已经添加的设置足够强大

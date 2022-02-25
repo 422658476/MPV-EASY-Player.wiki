@@ -24,7 +24,3 @@
 https://github.com/mpv-player/mpv/wiki/User-Scripts
 
 ***
-
----
-
-[back to top【返回此页顶部】](#)

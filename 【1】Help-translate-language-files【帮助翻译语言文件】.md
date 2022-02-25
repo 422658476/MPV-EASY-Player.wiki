@@ -19,8 +19,3 @@
 **已支持的额外语言:**
 
 + 意大利语语言文件(**it-mpveasygui.ts**和**it-mpveasysettings.ts**)：感谢[bovirus](https://github.com/bovirus)提供的意大利语翻译和对英语翻译的修正。
-
-
----
-
-[back to top【返回此页顶部】](#)

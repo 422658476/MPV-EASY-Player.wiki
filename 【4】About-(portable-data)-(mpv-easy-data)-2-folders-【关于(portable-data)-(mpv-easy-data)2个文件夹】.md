@@ -29,10 +29,9 @@ windows下mpv支持读取的配置路径基本包含2种。你只需要选择使
 
 - **使用文字说明可能还是会带来很多理解上的困扰，没有关系，你可以先从[release](https://github.com/422658476/MPV-EASY-Player/releases/tag/0.28.2)下载一个已经打包好的实例：【首页教程示例使用：mpv-0.28.2-i686-20180324(基于第一种方法,纯英文路径下使用)】，边使用边看下方的文字。**
 
-
 **第一种(仅支持在纯英文路径下完全正常工作,也就是MPV-EASY运行模式：原生2 | mode 2):**
 
-![](./img/mpv-conf-dir-1.jpg)
+![](https://github.com/422658476/MPV-EASY-Player/blob/master/img/mpv-conf-dir-1.jpg)
 
 步骤：
 
@@ -103,7 +102,7 @@ b.让mpv把历史记录文件保存到以下路径中
 
 **第二种(支持中文路径，但某些文件要复制到c盘,也就是MPV-EASY运行模式：兼容 | mode 0):**
 
-![](./img/mpv-conf-dir-2.jpg)
+![](https://github.com/422658476/MPV-EASY-Player/blob/master/img/mpv-conf-dir-2.jpg)
 
 ########### 注意：上方图片中第二个箭头是错误的 ###########
 

@@ -6,7 +6,7 @@
 
 ***
 
- MPV EASY Player的简介
+## MPV EASY Player的简介
 
 [MPV-EASY Player](https://www.rjno1.com/mpv-easy-player/) : 一个基于[MPV](https://github.com/mpv-player/mpv/),易于使用,现代化的视频播放器
 

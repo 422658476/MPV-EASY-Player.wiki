@@ -1,4 +1,4 @@
-🌐 Language of this page  : `中文` | [`English`](https://github-com.translate.goog/422658476/MPV-EASY-Player/wiki/?_x_tr_sl=zh-CN&_x_tr_tl=en&_x_tr_hl=zh-CN&_x_tr_pto=wapp)
+🌐 Language of this page  : `中文` | [`English`](https://github-com.translate.goog/422658476/MPV-EASY-Player/wiki/%E3%80%907%E3%80%91Keyboard-Control%E3%80%90%E5%BF%AB%E6%8D%B7%E9%94%AE%E3%80%91?_x_tr_sl=zh-CN&_x_tr_tl=en&_x_tr_hl=zh-CN&_x_tr_pto=wapp)
 
 **mpv的快捷键配置文件input.conf中每个按键要如何书写才能被正确识别**
 

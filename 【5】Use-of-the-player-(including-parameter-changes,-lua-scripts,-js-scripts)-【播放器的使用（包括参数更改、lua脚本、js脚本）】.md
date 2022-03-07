@@ -77,3 +77,48 @@ https://github.com/mpv-player/mpv/wiki/User-Scripts
 >[pause-when-minimize.lua](https://github.com/mpv-player/mpv/tree/master/TOOLS/lua)         ----> 最小化时自动暂停
 
 >[playlistmanager.lua](https://github.com/jonniek/mpv-playlistmanager)         ----> 高级播放列表，为了外观样式和多国语言的支持代码经过些许修改，需要你按下脚本中的快捷键才能使用
+
+---
+
+**使用anime4k**
+
+下载最新版的anime4k： https://github.com/bloc97/Anime4K/releases
+
+点击释出版本页面上的【Installation Instructions for GLSL/MPV (v4.xx)】链接，按照它的说明操作。
+
+第一步：
+
+Anime4K_v4.x.zip中所有***.glsl文件放入：
+
+【MPV-EASY Player\data\portable-data\shaders】文件夹（这个文件夹请自行创建）
+
+第二步：
+
+打开【MPV-EASY Player\data\mpv-easy-data\input.conf】文件
+
+打开【Installation Instructions for GLSL/MPV (v4.xx)】链接，根据自己显卡性能的强弱填入页面上给出的不同组快捷键：
+
+CTRL+1 no-osd ******
+
+CTRL+2 no-osd ******
+
+CTRL+3 no-osd ******
+
+*
+
+*
+
+*
+
+CTRL+0 no-osd change-list glsl-shaders clr “”
+
+第三步：
+
+打开任务管理器，开启监控gpu使用率功能。
+
+使用MPV-EASY Player运行一个动画视频，点击【CTRL+1】到【CTRL+6】任意一个快捷键开启不同设置的anime4k。
+
+这个时候比较任务管理器中mpv进程gpu使用率的变化，如果gpu使用率比不开启时增长了很多，说明开始生效了，或者直接目视比较画质。
+
+使用【CTRL+0】关闭anime4k
+

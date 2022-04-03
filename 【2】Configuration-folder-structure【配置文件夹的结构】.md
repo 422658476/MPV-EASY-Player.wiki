@@ -1,3 +1,4 @@
+<!--
 🌐 Language of this page  : `中文` | [`English`](https://github-com.translate.goog/422658476/MPV-EASY-Player/wiki/%E3%80%902%E3%80%91Configuration-folder-structure%E3%80%90%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E5%A4%B9%E7%9A%84%E7%BB%93%E6%9E%84%E3%80%91?_x_tr_sl=zh-CN&_x_tr_tl=en&_x_tr_hl=zh-CN&_x_tr_pto=wapp)
 
 **1.【MPV-EASY Player\data\portable-data】文件夹对应mpv的：**
@@ -24,3 +25,4 @@
 https://github.com/mpv-player/mpv/wiki/User-Scripts
 
 ***
+-->

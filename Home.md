@@ -1,3 +1,4 @@
+<!--
 ![](https://github.com/422658476/MPV-EASY-Player/blob/master/img/mpv-logo-128.png)  **MPV EASY Player的百科**
 
   🌐 Language of this page  : `中文` | [`English`](https://github-com.translate.goog/422658476/MPV-EASY-Player/wiki?_x_tr_sl=zh-CN&_x_tr_tl=en&_x_tr_hl=zh-CN&_x_tr_pto=wapp)
@@ -47,3 +48,4 @@ MPV-EASY Player虽然需要安装，但它实际上是一个不折不扣的绿�
 **那我为什么要写以上这些？还放在最前面？**
 
 为了尽量浪费你宝贵的时间啊。
+-->

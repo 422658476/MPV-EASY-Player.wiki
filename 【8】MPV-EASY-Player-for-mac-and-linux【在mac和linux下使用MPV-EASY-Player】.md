@@ -56,11 +56,11 @@ mpv for mac在osc样式方面的显示是有缺陷的，表现在于使用seekba
 
 使用#号注释掉seekbarstyle这行，也就是
 
-seekbarstyle=***  ---->  #seekbarstyle=***
+seekbarstyle=***  ->->->->  #seekbarstyle=***
 
 如果还是有osc方面的问题，可以顺便注释一下同一文件中的layout这行，也就是
 
-layout=***  ---->  #layout=***
+layout=***  ->->->->  #layout=***
 
 如果添加osc.lua且layout=box时，osc没有变为修改后的样式，那么请尝试修改你添加的那个额外的osc.lua
 

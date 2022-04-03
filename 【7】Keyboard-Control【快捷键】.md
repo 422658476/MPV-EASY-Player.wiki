@@ -1,3 +1,4 @@
+<!--
 🌐 Language of this page  : `中文` | [`English`](https://github-com.translate.goog/422658476/MPV-EASY-Player/wiki/%E3%80%907%E3%80%91Keyboard-Control%E3%80%90%E5%BF%AB%E6%8D%B7%E9%94%AE%E3%80%91?_x_tr_sl=zh-CN&_x_tr_tl=en&_x_tr_hl=zh-CN&_x_tr_pto=wapp)
 
 **mpv的快捷键配置文件input.conf中每个按键要如何书写才能被正确识别**
@@ -21,3 +22,4 @@ input.conf能够自定义所有的快捷键，但在mpv中并不仅仅只是这�
 幸运的是什么？
 
 作为一个播放器，mpv的日常使用往往并不需要你自定义快捷键，MPV-EASY Player中预设和修改的小部分快捷键已经足够你日常使用，也已经足够的方便，如果你想要自定义某些快捷键，根据上面这些信息，相信我，手动修改input.conf和脚本中的快捷键是一个更加明智和更加简单的选择。
+-->

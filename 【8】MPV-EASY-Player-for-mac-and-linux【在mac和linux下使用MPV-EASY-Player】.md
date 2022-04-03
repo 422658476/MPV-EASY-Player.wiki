@@ -1,3 +1,4 @@
+<!--
 🌐 Language of this page  : `中文` | [`English`](https://github-com.translate.goog/422658476/MPV-EASY-Player/wiki/%E3%80%908%E3%80%91MPV-EASY-Player-for-mac-and-linux%E3%80%90%E5%9C%A8mac%E5%92%8Clinux%E4%B8%8B%E4%BD%BF%E7%94%A8MPV-EASY-Player%E3%80%91?_x_tr_sl=zh-CN&_x_tr_tl=en&_x_tr_hl=zh-CN&_x_tr_pto=wapp)
 
 **linux**
@@ -70,3 +71,4 @@ layout=***  ---->  #layout=***
 layouts["bottombar"]改成layouts["box"] 同时 layouts["box"]改成layouts["bottombar"]，也就是进行互换。
 
 因为mpv for mac可能不会读取layout=*** 这个设置，而是直接忽略并强行使用layout=bottombar，由于修改的样式在layout=box时才会生效，mpv for mac只会强行读取layout=bottombar处的代码时，通过上方代码的互换，可以把修改后的样式代码从box样式下转移到bottombar样式下。
+-->
